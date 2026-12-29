@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "personal_site",
+=======
+  "name": "second-shepherd",
+>>>>>>> dd02e69e1d6a86d2fc86cfab2a59a0a2bc24834c
   "type": "module",
   "version": "0.0.1",
   "engines": {
